@@ -1,14 +1,5 @@
 # CS42 Build Week 01 — Cellular Automata and Conway's "Game of Life"
 
----
-
-**NOTE: This is not a data science project.** If you're in the data
-science track and want to do a DS-specific project, jump to the [Data
-Science Build Week
-Repo](https://github.com/LambdaSchool/CS-Data-Science-Build-Week-1).
-
----
-
 Welcome to John Conway's "Game of Life"! This is a computer science
 classic from 1970, a program that simulates a _cellular automaton_
 (plural _automata_). It has connections to all kinds of different
@@ -147,26 +138,6 @@ Implement at least 3 of the following features:
   and iOS might look at [SceneKit](https://developer.apple.com/scenekit/).
 - Explore alternate algorithms for finding the nth generation, such
   as [Hashlife](https://en.wikipedia.org/wiki/Hashlife)
-
-## Sample Wireframe
-
-Example wireframes here. _This is only one possible layout. You can use
-any layout you come up with, as long as it completes MVP._
-
-We encourage you to be creative with your presentation and make it your
-own.
-
-### Mobile
-
-iOS example, could also inspire mobile web.
-
-![wireframe](resources/ios/game-of-life-iOS-mock-1.png)
-![wireframe](resources/ios/game-of-life-iOS-mock-2.png)
-
-### Desktop/Tablet
-
-![wireframe](wireframes/wireframe_1.png)
-
 
 ## Code and Repo Quality
 

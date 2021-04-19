@@ -1,1 +1,1 @@
-e
+- [Home](https://github.com/chazkiker2/conway_game_of_life_react/wiki)

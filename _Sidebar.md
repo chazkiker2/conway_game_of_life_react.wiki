@@ -1,2 +1,3 @@
 - [Home](https://github.com/chazkiker2/conway_game_of_life_react/wiki)
 - [Spec](https://github.com/chazkiker2/conway_game_of_life_react/wiki/Spec)
+- [About Conway's *Game of Life*](https://github.com/chazkiker2/conway_game_of_life_react/wiki/ConwaysGameOfLife)
